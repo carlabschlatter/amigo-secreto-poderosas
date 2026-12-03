@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Amigo Secreto das Poderosas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff4f8;--ink:#3a1027;--soft:#8a566f;--pine:#d81b60;--pine2:#fde1ec;--red:#1f7a4d;--card:#ffffff;--line:#f6cadb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.tagname{font-family:"Young Serif",Georgia,serif;font-weight:400;text-wrap:balance}
+.top{background:linear-gradient(160deg,#e91e74,#b0124d);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) clamp(24px,3vw,36px);position:relative;overflow:hidden}
+.top::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.6) 1.6px,transparent 2.2px),radial-gradient(circle,rgba(255,255,255,.35) 1px,transparent 1.6px);background-size:64px 64px,36px 36px;background-position:0 0,18px 24px;pointer-events:none}
+.top::before{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,#1f7a4d 0 18px,#fff 18px 24px,#f5c542 24px 30px,#fff 30px 36px);z-index:1}
+.wrap{max-width:760px;margin:0 auto}
+.head{display:flex;gap:20px;align-items:center;justify-content:space-between;position:relative;z-index:2}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 6px}
+.top p{margin:0;color:#ffe3ee;max-width:52ch}
+.gift{width:92px;flex:none}
+main{padding:28px max(5vw,16px) 64px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid #f5a3c4;border-radius:16px;padding:20px;margin-bottom:18px}
+h2{font-size:24px;margin:0 0 4px;line-height:1.15}
+.hint{color:var(--soft);font-size:14px;margin:0 0 14px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #f5c542;outline-offset:2px}
+.grid2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>input{flex:1 1 180px;width:auto}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--pine2);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.primary{background:var(--pine);color:#fff;font-size:17px;padding:14px 26px}
+.green{background:#1f7a4d;color:#fff}
+.ghost{background:transparent;color:var(--soft);padding:8px 10px}
+ul{list-style:none;margin:0;padding:0}
+.people li,.res li{display:flex;gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.people li:first-child,.res li:first-child{border-top:0}
+.nm{flex:1 1 140px;font-weight:700;font-size:17px}
+.people input{flex:0 1 190px;width:auto;min-height:40px;padding:8px 10px}
+.count{color:var(--soft);font-size:14px}
+.err{color:#c2185b;font-weight:600;margin:10px 0 0;min-height:1em}
+.done{color:#1f7a4d;font-size:14px;font-weight:600}
+.tag{position:relative;margin:24px auto 8px;max-width:420px;background:#fff;color:#3a1027;border-radius:18px;padding:46px 28px 34px;text-align:center;box-shadow:0 18px 40px -18px rgba(0,0,0,.45);border:2px dashed #f2a7c3;animation:pop .5s ease-out}
+.tag::before{content:"";position:absolute;top:16px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#f5c542;border:3px solid var(--red)}
+.tag::after{content:"❄  ★  ❄";position:absolute;left:0;right:0;bottom:8px;color:#f2a7c3;font-size:14px;letter-spacing:4px}
+.tag small{display:block;color:#8a566f;font-size:15px}
+.tagname{font-size:clamp(38px,10vw,56px);line-height:1.05;margin:6px 0 12px;color:var(--pine);overflow-wrap:anywhere}
+.tag .meta{font-size:15px;color:#6b3a52}
+@keyframes pop{from{transform:rotate(-6deg) scale(.9);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.tag{animation:none}}
+.confirm{display:none;margin-top:12px;padding:12px;border-radius:10px;background:var(--pine2)}
+.confirm.on{display:block}
+.mute{font-size:13px;color:var(--soft)}
+.hello{text-align:center;padding:14px 0 6px}
+@media(max-width:600px){.grid2{grid-template-columns:minmax(0,1fr)}.gift{width:64px}.people input{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h1>Amigo Secreto das Poderosas</h1>
+        <p id="sub">Sorteie e mande a cada uma o seu link pelo WhatsApp. Nem quem organiza fica sabendo quem tirou quem.</p>
+      </div>
+      <svg class="gift" viewBox="0 0 100 100" aria-hidden="true">
+        <rect x="14" y="40" width="72" height="50" rx="6" fill="#fff"/>
+        <rect x="14" y="40" width="72" height="12" fill="#fbe0ea"/>
+        <rect x="8" y="30" width="84" height="16" rx="5" fill="#fff"/>
+        <rect x="44" y="30" width="12" height="60" fill="#1f7a4d"/>
+        <path d="M50 30C38 10 22 14 26 24c3 7 16 6 24 6zM50 30c12-20 28-16 24-6-3 7-16 6-24 6z" fill="#1f7a4d"/>
+        <circle cx="50" cy="29" r="5" fill="#f5c542"/>
+        <circle cx="24" cy="66" r="3" fill="#e91e74"/><circle cx="76" cy="78" r="3" fill="#e91e74"/><circle cx="30" cy="82" r="2.4" fill="#f5c542"/><circle cx="70" cy="60" r="2.4" fill="#f5c542"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="v-org">
+    <div class="card">
+      <h2>O evento</h2>
+      <p class="hint">Vai junto na mensagem de cada uma.</p>
+      <div class="grid2">
+        <div><label for="ev">Nome</label><input id="ev"></div>
+        <div><label for="val">Valor</label><input id="val"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Participantes <span class="count" id="cnt"></span></h2>
+      <p class="hint">Com o celular, o WhatsApp já abre na conversa da pessoa; sem ele, você escolhe o contato.</p>
+      <form class="row" id="fAdd">
+        <input id="nome" placeholder="Nome de quem participa" autocomplete="off">
+        <button class="green" type="submit">Adicionar</button>
+      </form>
+      <ul class="people" id="lista"></ul>
+    </div>
+
+    <div class="row">
+      <button class="primary" id="sortear" type="button">Sortear</button>
+      <span class="mute">O sorteio acontece só neste aparelho.</span>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+
+    <div class="card" id="resCard" hidden>
+      <h2>Sorteio feito</h2>
+      <p class="hint">Toque em WhatsApp em cada nome: abre a conversa com a mensagem pronta e um link só daquela pessoa. O nome sorteado vai escondido no link; você não vê. Não abra os links.</p>
+      <ul class="res" id="res"></ul>
+      <div class="row" style="margin-top:14px">
+        <button class="ghost" id="refazer" type="button">Sortear de novo</button>
+      </div>
+      <div class="confirm" id="conf">
+        Os links já enviados deixam de valer. Sortear de novo?
+        <div class="row" style="margin-top:8px"><button class="green" id="confSim" type="button">Sim, sortear de novo</button><button id="confNao" type="button">Cancelar</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="v-ver" hidden>
+    <div class="card" id="verCard"></div>
+  </section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='amigo-secreto-2026';
+const AL='23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+const BASE=location.origin+location.pathname;
+
+function enc(o){
+  const b=[...new TextEncoder().encode(JSON.stringify(o))];
+  const x=b.map((v,i)=>v^KEY.charCodeAt(i%KEY.length)^((i*37)&255));
+  x.push(b.reduce((a,v)=>(a+v)&255,0));
+  let bits='',out='';
+  for(const v of x)bits+=v.toString(2).padStart(8,'0');
+  while(bits.length%5)bits+='0';
+  for(let i=0;i<bits.length;i+=5)out+=AL[parseInt(bits.slice(i,i+5),2)];
+  return out;
+}
+function dec(s){
+  const ch=String(s).toUpperCase().split('').filter(c=>AL.includes(c));
+  let bits='';for(const c of ch)bits+=AL.indexOf(c).toString(2).padStart(5,'0');
+  const x=[];for(let i=0;i+8<=bits.length;i+=8)x.push(parseInt(bits.slice(i,i+8),2));
+  if(x.length<3)return null;
+  const sum=x.pop();
+  const b=x.map((v,i)=>v^KEY.charCodeAt(i%KEY.length)^((i*37)&255));
+  if(b.reduce((a,v)=>(a+v)&255,0)!==sum)return null;
+  try{return JSON.parse(new TextDecoder().decode(new Uint8Array(b)))}catch(e){return null}
+}
+function tagHTML(o){
+  const meta=[o.e,o.v&&'Valor: '+o.v].filter(Boolean).map(esc).join(' · ');
+  return`<div class="tag"><small>${esc(o.g)}, você tirou</small><div class="tagname">${esc(o.r)}</div>${meta?`<div class="meta">${meta}</div>`:''}</div>`;
+}
+
+/* Tela de quem recebe o link */
+const h=location.hash.slice(1);
+if(h.startsWith('r-')){
+  const o=dec(h.slice(2));
+  $('v-org').hidden=true;$('v-ver').hidden=false;
+  $('sub').textContent='Seu sorteio chegou.';
+  const card=$('verCard');
+  if(!o||!o.r){card.innerHTML='<h2>Esse link não abriu</h2><p class="hint" style="font-size:16px">Peça para quem organizou mandar de novo.</p>'}
+  else{
+    card.innerHTML=`<div class="hello"><p style="font-size:24px;margin:0 0 6px">Oi, <b>${esc(o.g)}</b>!</p><p class="hint" style="font-size:16px">Seu amigo secreto está aqui. Veja quando ninguém estiver olhando.</p><button class="primary" id="revela" type="button" style="font-size:19px;padding:16px 30px">Ver quem eu tirei</button></div>`;
+    $('revela').onclick=()=>{card.innerHTML=tagHTML(o)};
+  }
+}else{
+/* Tela de quem organiza */
+let st={ev:'Amigo Secreto das Poderosas',val:'R$ 200 a R$ 300',p:['Thaís','Raissa','Silvana','Carla','Mariana','Milla','Kel'].map(n=>({n,f:''})),res:null};
+try{const s=JSON.parse(localStorage.getItem('amigoPoderosas')||'null');if(s)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('amigoPoderosas',JSON.stringify(st))}catch(e){}};
+
+function draw(){
+  const names=st.p.map(p=>p.n);
+  const order=[...names].sort(()=>Math.random()-.5);
+  for(let t=0;t<4000;t++){
+    const r=[...names];
+    for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}
+    if(names.every((g,i)=>g!==r[i])){const m={};names.forEach((g,i)=>m[g]=r[i]);return order.map(g=>({g,r:m[g]}))}
+  }
+  return null;
+}
+const linkFor=r=>BASE+'#r-'+enc({e:st.ev,v:st.val,g:r.g,r:dec(r.h).r});
+function msg(r){
+  const L=[`Oi, ${r.g}! Saiu o sorteio do ${st.ev||'amigo secreto'}.`];
+  if(st.val)L.push(`Valor: ${st.val}`);
+  L.push('','Toque no link para ver quem você tirou (só você vê):',linkFor(r));
+  return L.join('\n');
+}
+function renderOrg(){
+  $('ev').value=st.ev;$('val').value=st.val;
+  $('cnt').textContent=st.p.length?`· ${st.p.length}`:'';
+  $('lista').innerHTML=st.p.length?st.p.map((p,i)=>`<li><span class="nm">${esc(p.n)}</span>
+    <input data-i="${i}" class="fone" inputmode="tel" placeholder="Celular (opcional)" value="${esc(p.f||'')}" aria-label="Celular de ${esc(p.n)}">
+    <button class="ghost" data-del="${i}" type="button" aria-label="Tirar ${esc(p.n)}">Tirar</button></li>`).join('')
+    :'<li class="mute">Ninguém ainda.</li>';
+  renderRes();
+}
+function renderRes(){
+  $('resCard').hidden=!st.res;
+  if(!st.res)return;
+  $('res').innerHTML=st.res.map((r,i)=>{
+    const p=st.p.find(q=>q.n===r.g)||{};
+    const tel=(p.f||'').replace(/\D/g,'');
+    const to=tel?(tel.length<=11?'55'+tel:tel):'';
+    return`<li><span class="nm">${esc(r.g)}</span><span class="done" id="ok${i}">${r.sent?'Enviado':''}</span>
+      <a class="btn green" data-i="${i}" target="_blank" rel="noopener" href="https://wa.me/${to}?text=${encodeURIComponent(msg(r))}">WhatsApp</a>
+      <button type="button" data-copy="${i}">Copiar mensagem</button></li>`}).join('');
+}
+const setErr=t=>$('err').textContent=t;
+
+$('fAdd').addEventListener('submit',e=>{
+  e.preventDefault();
+  const parts=$('nome').value.split(/[,;\n]/).map(s=>s.trim()).filter(Boolean);
+  for(const n of parts){
+    if(st.p.some(p=>p.n.toLowerCase()===n.toLowerCase())){setErr(`${n} já está na lista.`);continue}
+    st.p.push({n,f:''});
+  }
+  if(parts.length){st.res=null;$('nome').value='';setErr('')}
+  save();renderOrg();
+});
+$('lista').addEventListener('click',e=>{
+  const i=e.target.dataset.del;if(i===undefined)return;
+  st.p.splice(i,1);st.res=null;save();renderOrg();
+});
+$('lista').addEventListener('input',e=>{if(e.target.classList.contains('fone')){st.p[e.target.dataset.i].f=e.target.value;save();renderRes()}});
+for(const k of ['ev','val'])$(k).addEventListener('input',()=>{st[k]=$(k).value;save();renderRes()});
+
+function doDraw(){
+  if(st.p.length<3){setErr('Precisa de pelo menos 3 pessoas.');return}
+  const d=draw();
+  if(!d){setErr('Não deu para sortear. Tente de novo.');return}
+  st.res=d.map(({g,r})=>({g,h:enc({r}),sent:false}));
+  setErr('');$('conf').classList.remove('on');save();renderRes();
+  $('resCard').scrollIntoView({behavior:'smooth'});
+}
+$('sortear').addEventListener('click',()=>{if(st.res){$('conf').classList.add('on');$('resCard').scrollIntoView({behavior:'smooth'})}else doDraw()});
+$('refazer').addEventListener('click',()=>$('conf').classList.add('on'));
+$('confNao').addEventListener('click',()=>$('conf').classList.remove('on'));
+$('confSim').addEventListener('click',doDraw);
+
+$('res').addEventListener('click',async e=>{
+  const a=e.target.closest('a.btn'),c=e.target.dataset.copy;
+  const i=a?a.dataset.i:c;if(i===undefined)return;
+  const r=st.res[i];
+  if(c!==undefined){
+    try{await navigator.clipboard.writeText(msg(r));e.target.textContent='Copiado!'}catch(err){e.target.textContent='Não deu para copiar'}
+    setTimeout(()=>{e.target.textContent='Copiar mensagem'},1800);
+  }
+  r.sent=true;save();$('ok'+i).textContent='Enviado';
+});
+renderOrg();
+}
+}
+</script>
+</body>
+</html>
